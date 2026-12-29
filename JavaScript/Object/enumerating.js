@@ -1,10 +1,10 @@
 let groceriesPrice = {
   tomato: 2.5,
   onion: 1.5,
-  potato: 3.0,
-  garlic: 4.0,
-  ginger: 5.0,
-  cabbage: 6.0,
+  potato: 3.7,
+  garlic: 4.1,
+  ginger: 5.3,
+  cabbage: 6.8,
 };
 
 console.log(groceriesPrice);
