@@ -111,16 +111,16 @@
                // Answer 9 //
 
 
-let name = "Hosaena"; // Global variable
+// let name = "Hosaena"; // Global variable
 
-function greet() {
-    let name = "Alex"; // Local variable
-    console.log(name);
-}
+// function greet() {
+//     let name = "Alex"; // Local variable
+//     console.log(name);
+// }
 
-greet();
+// greet();
 
-console.log(name);
+// console.log(name);
 
 
              // Answer 10 //
